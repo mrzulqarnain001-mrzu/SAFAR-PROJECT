@@ -1,0 +1,211 @@
+/* SAJAL ZAHID */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+  background: #f4f7f9;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header and navigation */
+header {
+  background: #008cba;
+  color: white;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+header h1 {
+  margin: 0 0 14px;
+  font-size: 30px;
+  letter-spacing: 0.5px;
+}
+
+nav {
+  line-height: 2;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 8px;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: #d6f1fa;
+  text-decoration: underline;
+}
+
+hr {
+  display: none;
+}
+
+/* Login section */
+main {
+  width: min(90%, 460px);
+  margin: 48px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+main h2 {
+  margin: 0 0 10px;
+  color: #008cba;
+  font-size: 27px;
+}
+
+main > p {
+  color: #555;
+  line-height: 1.6;
+}
+
+form {
+  margin-top: 24px;
+  text-align: left;
+}
+
+fieldset {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+legend {
+  padding: 0 8px;
+  color: #008cba;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+label {
+  display: inline-block;
+  margin-bottom: 7px;
+  color: #333;
+  font-weight: 600;
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color: #008cba;
+  box-shadow: 0 0 0 3px rgba(0, 140, 186, 0.15);
+}
+
+.remember-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.remember-row label {
+  margin: 0;
+  font-weight: normal;
+}
+
+.button-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+button {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 7px;
+  background: #008cba;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+  background: #005f7f;
+  transform: translateY(-1px);
+}
+
+button[type="reset"] {
+  background: #777;
+  color: white;
+}
+
+button[type="reset"]:hover {
+  background: #555;
+}
+
+.forgot-link,
+.signup {
+  text-align: center;
+}
+
+a {
+  color: #008cba;
+}
+
+.forgot-link a,
+.signup a {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.forgot-link a:hover,
+.signup a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  margin-top: auto;
+  padding: 16px;
+  background: #008cba;
+  color: white;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* Mobile layout */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 25px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 2px 5px;
+  }
+
+  main {
+    margin: 28px auto;
+    padding: 22px 18px;
+  }
+
+  main h2 {
+    font-size: 23px;
+  }
+}

@@ -1,0 +1,140 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    padding: 20px 30px;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #008cba;
+    font-size: 35px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: #008cba;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+/* Paragraphs (tagline and footer) */
+p {
+    text-align: center;
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+/* Horizontal Lines */
+hr {
+    border: none;
+    height: 2px;
+    background-color: #008cba;
+    margin: 25px 0;
+}
+
+/* Booking Form Box */
+.booking {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Form Labels */
+b {
+    color: #333;
+    font-size: 16px;
+}
+
+/* Input Fields and Dropdowns */
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="date"]:focus,
+select:focus {
+    border-color: #008cba;
+    outline: none;
+}
+
+/* Submit Button */
+button {
+    background-color: #008cba;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #005f7f;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .booking {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    .booking {
+        padding: 15px;
+    }
+}
+
+img { max-width: 100%; }
+input, select, button { max-width: 100%; }
